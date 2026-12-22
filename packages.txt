@@ -1,0 +1,9 @@
+tesseract-ocr
+tesseract-ocr-fra
+tesseract-ocr-eng
+tesseract-ocr-ara
+libgl1
+libglib2.0-0
+antiword
+catdoc
+fonts-dejavu-core

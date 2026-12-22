@@ -1,0 +1,1 @@
+Correction KPI : sélection par indicateur validé, questions scrap dédiées, suppression de la comparaison numérique indiscriminée sur les réponses d’échéance, filtrage des questions génératives MTTR pour un KPI qualité. Tests locaux : 30 questions qualité sans MTTR, échéance semaine 6 avec cible 0,3 %, maintien du parcours MTTR. Interface et API non testées de bout en bout.
